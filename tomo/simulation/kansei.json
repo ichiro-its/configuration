@@ -1,0 +1,19 @@
+{
+  "accel_limit": {
+    "accel_back_limit": 620.0,
+    "accel_front_limit": 445.0,
+    "accel_right_limit": 570.0,
+    "accel_left_limit": 400.0
+  },
+  "orientation_limit": {
+    "pitch_back_limit": 60,
+    "pitch_front_limit": -65,
+    "roll_right_limit": 68,
+    "roll_left_limit": -68
+  },
+  "filter": {
+    "gyro_mux_x": 1.0,
+    "gyro_mux_y": 1.0,
+    "gyro_mux_z": 1.0
+  }
+}

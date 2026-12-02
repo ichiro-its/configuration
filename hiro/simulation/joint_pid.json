@@ -1,0 +1,89 @@
+{
+    "default": {
+        "kp": 25.0,
+        "ki": 0.0,
+        "kd": 0.1
+    },
+    "joints": {
+        "left_hip_yaw": {
+            "torque": 8.0,
+            "velocity": 5.76
+        },
+        "left_hip_roll": {
+            "torque": 8.0,
+            "velocity": 5.76
+        },
+        "left_hip_pitch": {
+            "torque": 8.0,
+            "velocity": 5.76
+        },
+        "left_knee": {
+            "torque": 8.0,
+            "velocity": 5.76
+        },
+        "left_ankle_pitch": {
+            "torque": 8.0,
+            "velocity": 5.76
+        },
+        "left_ankle_roll": {
+            "torque": 8.0,
+            "velocity": 5.76
+        },
+        "right_hip_yaw": {
+            "torque": 8.0,
+            "velocity": 5.76
+        },
+        "right_hip_roll": {
+            "torque": 8.0,
+            "velocity": 5.76
+        },
+        "right_hip_pitch": {
+            "torque": 8.0,
+            "velocity": 5.76
+        },
+        "right_knee": {
+            "torque": 8.0,
+            "velocity": 5.76
+        },
+        "right_ankle_pitch": {
+            "torque": 8.0,
+            "velocity": 5.76
+        },
+        "right_ankle_roll": {
+            "torque": 8.0,
+            "velocity": 5.76
+        },
+        "left_shoulder_pitch": {
+            "torque": 5.84,
+            "velocity": 8.17
+        },
+        "left_shoulder_roll": {
+            "torque": 5.84,
+            "velocity": 8.17
+        },
+        "left_elbow": {
+            "torque": 5.84,
+            "velocity": 8.17
+        },
+        "right_shoulder_pitch": {
+            "torque": 5.84,
+            "velocity": 8.17
+        },
+        "right_shoulder_roll": {
+            "torque": 5.84,
+            "velocity": 8.17
+        },
+        "right_elbow": {
+            "torque": 5.84,
+            "velocity": 8.17
+        },
+        "head_yaw": {
+            "torque": 2.48,
+            "velocity": 7.02
+        },
+        "head_pitch": {
+            "torque": 2.48,
+            "velocity": 7.02
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+  "camera_matrix": {
+    "fx": 386.2741699796952,
+    "fy": 386.2741699796952,
+    "cx": 160.0,
+    "cy": 120.0
+  },
+  "image": {
+    "width": 320,
+    "height": 240
+  },
+  "distortion": {
+    "use_distortion": false
+  }
+}
